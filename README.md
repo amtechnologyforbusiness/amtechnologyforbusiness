@@ -1,6 +1,6 @@
 # AM Technology
 
-**We build software around your business.**
+**Your Business. Your Way. Our Technology.**
 
 AM Technology develops bespoke software, ERP systems, websites and mobile apps. We start by learning how your teams work, from the first customer order to the final delivery. Then we build the workflows, approvals and reports they need.
 
